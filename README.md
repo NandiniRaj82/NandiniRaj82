@@ -1,222 +1,52 @@
-
-<!--
-  NANDINI RAJ — GitHub Profile
-  Design: Dark editorial / brutalist engineering portfolio
--->
-
 <div align="center">
 
-# NANDINI RAJ
+# Nandini Raj
 
-### SOFTWARE ENGINEER · BUILDER · CO-FOUNDER
+**Co-Founder & CTO at [CrediTouch](https://creditouch.ai) · Backend & Distributed Systems Engineer**
 
-<br/>
+Designing fault-tolerant backends, event-driven pipelines, and B2B software that runs in production.
 
-# I BUILD THINGS<br/>
-# THAT RUN IN **PRODUCTION.**
-
-I’m a Computer Science undergraduate at IIIT Raichur.
-I work across backend systems, full-stack products, cloud infrastructure,
-and AI-powered tools — from the first line of code to production.
-
-<br/>
-
-[PORTFOLIO](#selected-work) &nbsp; / &nbsp;
-[RESUME](./Nandini_Raj_Resume.pdf) &nbsp; / &nbsp;
-[LINKEDIN](https://www.linkedin.com/in/nandini-raj-6787242a1/) &nbsp; / &nbsp;
-[EMAIL](mailto:nandiniraj175@gmail.com)
-
-<br/>
+[CrediTouch](https://creditouch.ai) &nbsp;·&nbsp; [Portfolio](https://portfoli-vert-sigma.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/nandini-raj-6787242a1/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Nandini_Raj/) &nbsp;·&nbsp; [Email](mailto:nandiniraj175@gmail.com)
 
 </div>
 
 ---
 
-## 01 / THE ENGINEERING
+### What I Build
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 66K+
-
-**Lines of production code**
-
-Built across a production backend at Helium Smart Air.
-
-</td>
-<td width="50%" valign="top">
-
-### 500+
-
-**Automated tests**
-
-Focused on reliability and production behavior.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 100K
-
-**WhatsApp campaign recipients**
-
-Load-tested campaign infrastructure with zero duplicate sends.
-
-</td>
-<td width="50%" valign="top">
-
-### 313 msg/s
-
-**Campaign throughput**
-
-Measured during load testing.
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://creditouch.ai">CrediTouch</a></strong> &nbsp;<sub><code>CO-FOUNDER &amp; CTO</code></sub><br><br>
+      B2B accounts receivable that runs itself — ranked daily call queues, automated payment reminders, promise and dispute tracking, AI spreadsheet ingestion, and a read-only Windows connector for Tally.<br><br>
+      <sub><code>Next.js</code> &nbsp;<code>NestJS</code> &nbsp;<code>FastAPI</code> &nbsp;<code>PostgreSQL</code> &nbsp;<code>Windows / .NET</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Helium Smart Air</strong> &nbsp;<sub><code>SDE INTERN · AUG 2026 – PRESENT</code></sub><br><br>
+      Built the core backend from scratch on AWS (<code>66k+</code> LOC, <code>500+</code> tests, <code>28</code> ADRs). Engineered a Redis-throttled WhatsApp engine load-tested at <strong>100k recipients @ 313 msg/s with 0 duplicates</strong>, transactional outbox pipelines, idempotent payments, and Next.js A/B testing.<br><br>
+      <sub><code>NestJS</code> &nbsp;<code>AWS CDK</code> &nbsp;<code>SQS / EventBridge</code> &nbsp;<code>Redis</code> &nbsp;<code>DocumentDB</code></sub>
+    </td>
+  </tr>
 </table>
 
----
+### Selected Engineering
 
-## 02 / SELECTED WORK
+| Project / Role | Scope | Impact |
+|---|---|---|
+| **[FlowFinder](https://github.com/NandiniRaj82/FlowFinder)** · [Live](https://flowfinder.vercel.app/) | AI WCAG 2.1 & Figma UI-drift auditor | Lighthouse + Axe Core + IoU pixel diffing + Gemini SSE PR automation |
+| **[Dynamic QR Attendance](https://github.com/NandiniRaj82/Dynamic-QR-Attendance-System-REST-API)** | High-concurrency check-in REST API | Time-bound rotating QR tokens with indexed low-latency reads/writes |
+| **Dokaai** <sub>`SDE Intern · 2025`</sub> | Live React app & API documentation | 25+ prod UI/UX fixes, query tuning (`+20%` perf), Docusaurus/Redocusaurus |
+| **Koach** <sub>`SDE Intern · 2025`</sub> | Design system & data pipeline | 15+ Figma components (`-30%` dev time), DB indexing (`250ms → 40ms`) |
 
-### `01` — HELIUM SMART AIR
-**Software Development Engineer Intern · Aug 2026 — Present**
+### Core Stack
 
-Building production backend systems for a consumer electronics company.
-
-- Designed and built event-driven after-sales infrastructure.
-- Worked with AWS ECS, Lambda, SQS, EventBridge, DocumentDB and S3.
-- Implemented integrations with logistics and service providers.
-- Built WhatsApp campaign infrastructure with large-scale load testing.
-- Worked on payment hardening, A/B testing and backend reliability.
-- Used AWS CDK and GitHub Actions OIDC for infrastructure and deployment workflows.
-
-`NestJS` `TypeScript` `AWS` `SQS` `EventBridge` `DocumentDB` `CDK`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,cpp,py,nodejs,nestjs,nextjs,react,fastapi,postgres,mongodb,redis,aws,docker,kubernetes,git,figma&perline=8&theme=dark">
+  <img alt="TypeScript, C++, Python, Node.js, NestJS, Next.js, React, FastAPI, PostgreSQL, MongoDB, Redis, AWS, Docker, Kubernetes, Git, Figma" src="https://skillicons.dev/icons?i=ts,cpp,py,nodejs,nestjs,nextjs,react,fastapi,postgres,mongodb,redis,aws,docker,kubernetes,git,figma&perline=8&theme=light">
+</picture>
 
 ---
 
-### `02` — CREDITOUCH
-**Co-Founder & CTO**
-
-Building software for B2B finance teams to manage accounts receivable.
-
-The problem: finance teams still rely on spreadsheets, manual follow-ups,
-and scattered communication to collect payments.
-
-The product: a focused workflow to prioritize overdue invoices,
-track payment promises, manage disputes, and automate customer reminders.
-
-- Conducted 10+ customer interviews.
-- Built the core product and backend systems.
-- Working toward pilot customers and real-world validation.
-
-`Product Engineering` `Full Stack` `SaaS` `AI`
-
-[VISIT CREDITOUCH ↗](https://creditouch.ai)
-
----
-
-### `03` — FLOWFINDER AI
-**AI-Powered Accessibility & Design Audit**
-
-An automated tool to identify accessibility and design inconsistencies
-and help developers fix them.
-
-- Accessibility auditing using Lighthouse and Axe.
-- WCAG 2.1 checks.
-- Figma-based visual comparison using pixel difference and IoU.
-- AI-generated fixes using Gemini.
-- Server-Sent Events for streaming updates.
-- Automated pull request generation.
-
-`AI` `Gemini` `Figma API` `SSE` `WCAG` `Automation`
-
----
-
-### `04` — QR ATTENDANCE SYSTEM
-**Dynamic QR-Based Attendance**
-
-A QR-based attendance system built to simplify attendance tracking.
-
-- Dynamic QR generation.
-- Backend APIs for attendance management.
-- React-based interface.
-
-`Node.js` `React` `API Development`
-
----
-
-## 03 / EXPERIENCE
-
-| Company | Role | Period |
-|:---|:---|:---|
-| **Helium Smart Air** | Software Development Engineer Intern | Aug 2026 — Present |
-| **Dokaai** | Software Development Engineer Intern | Jun 2025 — Sep 2025 |
-| **Koach** | Software Development Engineer Intern | Jan 2025 — Mar 2025 |
-
-### DOKAAI
-
-- Delivered 25+ production UI/UX fixes.
-- Improved application performance by 20%.
-- Built responsive interfaces and contributed to documentation.
-
-### KOACH
-
-- Developed 15+ reusable components shared across 3 teams.
-- Reduced frontend development time by 30%.
-- Improved client-side rendering performance by 25%.
-- Reduced query latency from 250ms to 40ms.
-
----
-
-## 04 / TECHNICAL TOOLKIT
-
-**LANGUAGES**
-`C++` `Python` `JavaScript` `TypeScript`
-
-**FRONTEND**
-`React` `Next.js` `HTML` `CSS`
-
-**BACKEND**
-`Node.js` `NestJS` `FastAPI` `REST APIs`
-
-**DATABASES**
-`PostgreSQL` `MongoDB` `DocumentDB`
-
-**CLOUD & INFRASTRUCTURE**
-`AWS` `Docker` `Kubernetes` `GCP` `S3` `Lambda` `SQS` `EventBridge`
-
-**TOOLS**
-`Git` `GitHub Actions` `AWS CDK` `Figma API`
-
----
-
-## 05 / OUTSIDE THE CODE
-
-- **300+ LeetCode problems** solved in C++.
-- National-level participation in **Smart India Hackathon**.
-- **Project Lead**, SciTech Club.
-- Interested in distributed systems, product engineering, and building things from scratch.
-
----
-
-<div align="center">
-
-## LET'S BUILD SOMETHING THAT MATTERS.
-
-I'm interested in software engineering opportunities where I can
-solve meaningful problems, take ownership, and learn by building.
-
-<br/>
-
-[EMAIL ME ↗](mailto:nandiniraj175@gmail.com) &nbsp; / &nbsp;
-[LINKEDIN ↗](https://www.linkedin.com/in/nandini-raj-6787242a1/) &nbsp; / &nbsp;
-[LEETCODE ↗](https://leetcode.com/u/Nandini_Raj/)
-
-<br/>
-
-<sub>© NANDINI RAJ · ENGINEERED WITH INTENT.</sub>
-
-</div>
+<p align="center">
+  <sub>B.Tech CSE @ IIIT Raichur ('27) &nbsp;·&nbsp; Project Lead, SciTech Club &nbsp;·&nbsp; 300+ LeetCode (C++) &nbsp;·&nbsp; Smart India Hackathon</sub>
+</p>
