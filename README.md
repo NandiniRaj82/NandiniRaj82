@@ -1,8 +1,9 @@
-# NANDINI RAJ
-
-### Everything arrives twice.<br>It only counts once.
-
-Backend engineer. Co-founder & CTO, [CrediTouch](https://creditouch.ai).
+<a href="https://portfoli-vert-sigma.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img src="./assets/hero-dark.svg" width="100%" alt="Nandini Raj. Everything arrives twice. It only counts once. Backend engineer, co-founder and CTO of CrediTouch.">
+  </picture>
+</a>
 
 Queues repeat jobs. Customers press Pay twice. Networks retry. I build backends where the second arrival changes nothing.
 
@@ -34,11 +35,10 @@ Helium sells its own air conditioners online. I spent my first months on the sto
 
 Its first job was WhatsApp campaigns. The sender slows itself down when WhatsApp pushes back, can be paused within seconds, and never sends a message it has already claimed. It has been in production since November 2026.
 
-| 100,000 | 0 | 313/s | 0 |
-| :-: | :-: | :-: | :-: |
-| recipients, one campaign | messages sent twice | sustained send rate | sent while paused |
-
-<sub>Local load test on a laptop, against a simulated WhatsApp API.</sub>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/proof-light.svg">
+  <img src="./assets/proof-dark.svg" width="100%" alt="Load test: a campaign to 100,000 recipients with 0 messages sent twice. 313 messages a second sustained, 319 seconds to settle them all, 0 sent while paused. Run locally on a laptop against a simulated WhatsApp API.">
+</picture>
 
 <details>
 <summary><b>How it's built</b></summary>
@@ -61,16 +61,10 @@ Accounting software records the invoice. After that, finance teams chase the mon
 
 I work on the web app, the accounting integrations and the CrediTouch Connector. The Connector exists because Tally, which many Indian companies keep their books in, runs on a PC in the office where no cloud can reach it. So I wrote a Windows service that reads it, never changes it, and sends every record out.
 
-```mermaid
-flowchart LR
-  subgraph office["Customer's PC"]
-    T["Tally"] -->|reads only| C["Connector"] --> O[("Outbox on disk")]
-  end
-  subgraph cloud["CrediTouch"]
-    M["Mirror"] --> P["Map to debtors and invoices"]
-  end
-  O -->|"signed HTTPS, outbound only"| M
-```
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/connector-light.svg">
+  <img src="./assets/connector-dark.svg" width="100%" alt="Tally, on the customer's PC, is read by the Connector, which keeps an outbox and sends signed, outbound-only HTTPS to CrediTouch. Nothing listens on the customer's network. CrediTouch mirrors the data, then maps it.">
+</picture>
 
 <details>
 <summary><b>Decisions I'd defend</b></summary>
